@@ -1,6 +1,6 @@
 context:
   name: ccflow-celery
-  version: "0.1.1"
+  version: "0.1.2"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/ccflow-celery/ccflow_celery-${{ version }}.tar.gz
-  sha256: c26f35be437eaa55102990a53128399c8086e658fe490f5ca6ac94b69a8a86aa
+  sha256: 5d54ef69636058ebbb5bcd99fd4bf61b5ff36ae370711036ed3964feb0d7aa7e
 
 build:
   noarch: python
